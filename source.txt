@@ -1,0 +1,4 @@
+Hello world, this is a test.
+Python file handling is powerful.
+Exception handling makes code robust.
+This is the last line.sou
